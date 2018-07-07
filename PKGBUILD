@@ -2,7 +2,7 @@
 
 pkgname=palemoon-bin
 pkgver=27.9.3
-pkgrel=1
+pkgrel=2
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('i686' 'x86_64')
 url="http://linux.palemoon.org/"
@@ -45,11 +45,6 @@ package() {
     "$pkgdir/usr/share/icons/hicolor/48x48/apps/palemoon.png"
   install -Dm644 palemoon/browser/icons/mozicon128.png \
     "$pkgdir/usr/share/icons/hicolor/128x128/apps/palemoon.png"
-
-  # use system-provided dictionaries
-  rm -rf "$pkgdir"/usr/lib/palemoon/{dictionaries,hyphenation}
-  ln -s /usr/share/hunspell "$pkgdir/usr/lib/palemoon/dictionaries"
-  ln -s /usr/share/hyphen "$pkgdir/usr/lib/palemoon/hyphenation"
 
   # avoid duplicate binaries
   # https://bugzilla.mozilla.org/show_bug.cgi?id=658850
