@@ -14,10 +14,7 @@ depends=('alsa-lib'
     'libxt'
     'mime-types'
     'nss')
-optdepends=('gst-plugins-good: h.264 video, aac and mp3 audio playback'
-            'gst-libav: h.264 video, aac and mp3 audio playback'
-            'hunspell: spell checker and morphological analyzer'
-            'hyphen: library for hyphenation and justification')
+optdepends=('ffmpeg: record, convert, and stream audio and video')
 provides=("palemoon=$pkgver")
 conflicts=('palemoon')
 replaces=('palemoon-atom-bin')
@@ -45,8 +42,4 @@ package() {
     "$pkgdir/usr/share/icons/hicolor/48x48/apps/palemoon.png"
   install -Dm644 palemoon/browser/icons/mozicon128.png \
     "$pkgdir/usr/share/icons/hicolor/128x128/apps/palemoon.png"
-
-  # avoid duplicate binaries
-  # https://bugzilla.mozilla.org/show_bug.cgi?id=658850
-  ln -sf palemoon "$pkgdir/usr/lib/palemoon/palemoon-bin"
 }
