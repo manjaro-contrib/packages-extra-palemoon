@@ -2,7 +2,7 @@
 
 pkgname=palemoon-bin
 pkgver=28.15.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
 url="http://linux.palemoon.org/"
@@ -23,7 +23,7 @@ source=('palemoon.desktop')
 source_x86_64=("https://linux.palemoon.org/datastore/release/palemoon-$pkgver.linux-x86_64.tar.xz")
 source_i686=("https://linux.palemoon.org/datastore/release/palemoon-$pkgver.linux-i686.tar.xz")
 # link to latest tarball: http://linux.palemoon.org/download/mainline/
-sha256sums=('300b57a9c8d9b6d972fab2f025e1432f25a013833f513fd2032ea44b70da999f')
+sha256sums=('2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
 sha256sums_x86_64=('ffefa8bd11c68ce1d318a7838a61a74b4718e43b33424cc44cc93e7bba5ba959')
 
 package() {
