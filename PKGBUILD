@@ -1,7 +1,7 @@
 # Maintainer: Bernhard Landauer <oberon@manjaro.org>
 
 pkgname=palemoon-bin
-pkgver=28.16.0
+pkgver=28.17.0
 pkgrel=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
@@ -20,11 +20,10 @@ conflicts=('palemoon')
 replaces=('palemoon-atom-bin')
 options=('!strip')
 source=('palemoon.desktop')
-source_x86_64=("https://linux.palemoon.org/datastore/release/palemoon-$pkgver.linux-x86_64.tar.xz")
-source_i686=("https://linux.palemoon.org/datastore/release/palemoon-$pkgver.linux-i686.tar.xz")
+source_x86_64=("https://linux.palemoon.org/datastore/release/palemoon-$pkgver.linux-x86_64-gtk2.tar.xz")
 # link to latest tarball: http://linux.palemoon.org/download/mainline/
 sha256sums=('2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
-sha256sums_x86_64=('573a048e948ef907275ba99a3eb178a16b9c8db38d401c411bb5562932c3320f')
+sha256sums_x86_64=('4bd82662526ccde144b8c3f73b8fbd6f0d5a6b7fffafe1f96c30f9dc8584088d')
 
 package() {
   install -d "$pkgdir"/usr/{bin,lib}
