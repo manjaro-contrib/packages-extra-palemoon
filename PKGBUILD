@@ -22,7 +22,7 @@ options=('!strip')
 source=("$url/datastore/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
   palemoon.desktop)
 # link to latest tarball: http://linux.palemoon.org/download/mainline/
-sha256sums=('72ea03e115a1336cca551c2c3776bd5101890146e7d43568c5f9c83bdb30930b'
+sha256sums=('eb2a3da43fbd4660abd62f220eb65d935af55c441612dc3021c2b26a50a515bd'
             '2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
 
 package() {
