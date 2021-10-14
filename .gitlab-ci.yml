@@ -11,5 +11,5 @@ trigger-CI:
     - 'sed -i -e "s/package:.*/package: $PACKAGE/" build-package.yml'
     - 'sed -i -e "s/repo:.*/repo: $REPO/" build-package.yml'
     - git add build-package.yml
-    - git 'commit -m"build $PACKAGE"'
+    - 'git commit -m"build $PACKAGE"'
     - git push
