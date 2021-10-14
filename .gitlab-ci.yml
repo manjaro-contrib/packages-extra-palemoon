@@ -4,6 +4,7 @@ trigger-CI:
   variables:
     PACKAGE: palemoon-bin
   script:
+    - '[[ ! -d package/CI ]] && git clone git@github.com:manjaro/package-CI.git'
     - cd package-CI/.github/workflows
     - git pull
     - 'sed -i -e "s/package:.*/package: $PACKAGE/" build-package.yml'
