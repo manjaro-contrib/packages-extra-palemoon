@@ -3,11 +3,13 @@ trigger-CI:
     - package-CI
   variables:
     PACKAGE: palemoon-bin
+    REPO: community
   script:
     - '[[ ! -d package/CI ]] && git clone git@github.com:manjaro/package-CI.git'
     - cd package-CI/.github/workflows
     - git pull
     - 'sed -i -e "s/package:.*/package: $PACKAGE/" build-package.yml'
+    - 'sed -i -e "s/repo:.*/package: $REPO/" build-package.yml'
     - git add build-package.yml
     - git commit -m"build $PACKAGE"
     - git push
