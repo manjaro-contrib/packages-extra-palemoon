@@ -32,12 +32,12 @@ package() {
   install -Dm644 palemoon.desktop "$pkgdir/usr/share/applications/palemoon.desktop"
 
   # icons
-  install -Dm644 palemoon/chrome/icons/default/default16.png \
+  install -Dm644 palemoon/browser/chrome/icons/default/default16.png \
     "$pkgdir/usr/share/icons/hicolor/16x16/apps/palemoon.png"
-  install -Dm644 palemoon/chrome/icons/default/default32.png \
+  install -Dm644 palemoon/browser/chrome/icons/default/default32.png \
     "$pkgdir/usr/share/icons/hicolor/32x32/apps/palemoon.png"
-  install -Dm644 palemoon/chrome/icons/default/default48.png \
+  install -Dm644 palemoon/browser/chrome/icons/default/default48.png \
     "$pkgdir/usr/share/icons/hicolor/48x48/apps/palemoon.png"
-  install -Dm644 palemoon/icons/mozicon128.png \
+  install -Dm644 palemoon/browser/icons/mozicon128.png \
     "$pkgdir/usr/share/icons/hicolor/128x128/apps/palemoon.png"
 }
