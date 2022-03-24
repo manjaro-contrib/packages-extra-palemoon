@@ -3,6 +3,7 @@
 pkgname=palemoon-bin
 pkgver=29.4.5
 pkgrel=1
+epoch=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
 url="http://linux.palemoon.org/"
