@@ -1,9 +1,8 @@
 # Maintainer: Bernhard Landauer <oberon@manjaro.org>
 
 pkgname=palemoon-bin
-pkgver=29.4.5
+pkgver=30.0.0
 pkgrel=1
-epoch=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
 url="http://linux.palemoon.org/"
@@ -23,7 +22,7 @@ options=('!strip')
 source=("$url/datastore/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
   palemoon.desktop)
 # link to latest tarball: http://linux.palemoon.org/download/mainline/
-sha256sums=('69d12cbcdb18ea2051752666d4636afd5ff883014bd69128c8ba28f066bdc73e'
+sha256sums=('49ca997d8c54353b530b01c2d6f223cde6205123cd6c8b4cc9ce0fc669a45805'
             '2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
 
 package() {
