@@ -20,10 +20,10 @@ provides=("palemoon=$pkgver")
 conflicts=('palemoon')
 replaces=('palemoon-atom-bin')
 options=('!strip')
-source=("$url/datastore/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
+source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
   palemoon.desktop)
 # link to latest tarball: http://linux.palemoon.org/download/mainline/
-sha256sums=('151ec87a3f197e446a7ee3c8973fe4c1fc48bee44bc1f9500b56c0d91e26dc71'
+sha256sums=('4dfc3e8540024af45ecd1b714671d757ed62f4be20bd0b4ea1f8bd8ef8b897a0'
             '2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
 
 package() {
