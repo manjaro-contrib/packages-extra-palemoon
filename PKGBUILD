@@ -1,7 +1,7 @@
 # Maintainer: Bernhard Landauer <oberon@manjaro.org>
 
 pkgname=palemoon-bin
-pkgver=32.1.1
+pkgver=32.2.0
 pkgrel=1
 epoch=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
