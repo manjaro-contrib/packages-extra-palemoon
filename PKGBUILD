@@ -1,9 +1,8 @@
 # Maintainer: Bernhard Landauer <oberon@manjaro.org>
 
-pkgname=palemoon-bin
+pkgname=palemoon
 pkgver=32.2.1
 pkgrel=1
-epoch=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
 url="http://linux.palemoon.org/"
@@ -16,9 +15,7 @@ depends=('alsa-lib'
     'mime-types'
     'nss')
 optdepends=('ffmpeg: record, convert, and stream audio and video')
-provides=("palemoon=$pkgver")
-conflicts=('palemoon')
-replaces=('palemoon-atom-bin')
+replaces=('palemoon-bin')
 options=('!strip')
 source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
   palemoon.desktop)
