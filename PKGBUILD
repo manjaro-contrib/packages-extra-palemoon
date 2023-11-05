@@ -15,13 +15,14 @@ depends=('alsa-lib'
     'mime-types'
     'nss')
 optdepends=('ffmpeg: record, convert, and stream audio and video')
-replaces=('palemoon-bin')
 options=('!strip')
-source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"
-  palemoon.desktop)
-# link to latest tarball: http://linux.palemoon.org/download/mainline/
+source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"{,.sig}
+        palemoon.desktop)
 sha256sums=('b9b520a4e99cd34def6e24cda6a0c1d8d5192b4f5ad0ef4035772f5e7a712e49'
-            '2230f23eb400f32aecbd2596d9430779a0c324e44b5928a164c1a592452375b8')
+            'SKIP'
+            '442f46eadbb9a54bfb9549d8ad81603e3c21ce7bdc9095f6a391cff992536adc')
+validpgpkeys=('439F46F42C6AE3D23CF52E70865E6C87C65285EC' # trava90 <travawine@protonmail.com>>
+              '3DAD8CD107197488D2A2A0BD40481E7B8FCF9CEC') # Moonchild (RSA signing key) <moonchild@palemoon.org>
 
 package() {
   install -d "$pkgdir"/usr/{bin,lib}
