@@ -1,7 +1,7 @@
 # Maintainer: Bernhard Landauer <oberon@manjaro.org>
 
 pkgname=palemoon
-pkgver=32.5.0
+pkgver=32.5.1
 pkgrel=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
@@ -18,7 +18,7 @@ optdepends=('ffmpeg: record, convert, and stream audio and video')
 options=('!strip')
 source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"{,.sig}
         palemoon.desktop)
-sha256sums=('b9b520a4e99cd34def6e24cda6a0c1d8d5192b4f5ad0ef4035772f5e7a712e49'
+sha256sums=('3d59b01d7a7adfd46c8930bbcf1cdc1cf41496930b851aaead0c42736f15a621'
             'SKIP'
             '442f46eadbb9a54bfb9549d8ad81603e3c21ce7bdc9095f6a391cff992536adc')
 validpgpkeys=('439F46F42C6AE3D23CF52E70865E6C87C65285EC' # trava90 <travawine@protonmail.com>>
