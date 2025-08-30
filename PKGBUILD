@@ -2,7 +2,7 @@
 # latest version: https://www.palemoon.org/download.shtml
 
 pkgname=palemoon
-pkgver=33.8.1.2
+pkgver=33.8.2
 pkgrel=1
 pkgdesc="Open source web browser based on Firefox focusing on efficiency."
 arch=('x86_64')
@@ -19,7 +19,7 @@ optdepends=('ffmpeg: record, convert, and stream audio and video')
 options=('!strip')
 source=("https://rm-eu.palemoon.org/release/palemoon-$pkgver.linux-x86_64-gtk3.tar.xz"{,.sig}
         palemoon.desktop)
-sha256sums=('e83cc65e93559c7b3439ab06ac756477e76403741f200bded4fa71c8960897e4'
+sha256sums=('d0b7f06442d8e011a8853d8a0c441862efa824804a5e0e32cd952e08e6347400'
             'SKIP'
             '442f46eadbb9a54bfb9549d8ad81603e3c21ce7bdc9095f6a391cff992536adc')
 validpgpkeys=('439F46F42C6AE3D23CF52E70865E6C87C65285EC' # trava90 <travawine@protonmail.com>>
